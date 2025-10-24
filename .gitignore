@@ -1,0 +1,20 @@
+# Dev artifacts
+.vscode/
+.idea/
+*.csv
+*.xlsx
+*.xls
+.env
+*.Identifier
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+env/
